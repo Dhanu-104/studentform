@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Attendance Manager</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="login">Login</string>
+    <string name="demo_hint">Demo login — username: admin, password: admin123</string>
+    <string name="manage_students">Manage Students</string>
+    <string name="mark_attendance">Mark Attendance</string>
+    <string name="view_reports">View Reports</string>
+    <string name="logout">Logout</string>
+</resources>

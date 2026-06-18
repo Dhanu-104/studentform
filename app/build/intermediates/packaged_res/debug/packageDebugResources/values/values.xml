@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="absent">#C62828</color>
+    <color name="accent">#26A69A</color>
+    <color name="bg">#F5F7FA</color>
+    <color name="black">#212121</color>
+    <color name="card_attendance">#26A69A</color>
+    <color name="card_logout">#C62828</color>
+    <color name="card_reports">#6A1B9A</color>
+    <color name="card_students">#1565C0</color>
+    <color name="gray">#757575</color>
+    <color name="present">#2E7D32</color>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Student Attendance Manager</string>
+    <string name="demo_hint">Demo login — username: admin, password: admin123</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_username">Username</string>
+    <string name="login">Login</string>
+    <string name="login_subtitle">Sign in to continue</string>
+    <string name="logout">Logout</string>
+    <string name="manage_students">Manage Students</string>
+    <string name="mark_attendance">Mark Attendance</string>
+    <string name="view_reports">View Reports</string>
+    <style name="Theme.StudentAttendanceManager" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+    <style name="Theme.StudentAttendanceManager.ActionBar" parent="Theme.Material3.Light">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#E3F2FD</color>
+    <color name="accent">#26A69A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#212121</color>
+    <color name="gray">#757575</color>
+    <color name="bg">#F5F7FA</color>
+    <color name="present">#2E7D32</color>
+    <color name="absent">#C62828</color>
+    <color name="card_students">#1565C0</color>
+    <color name="card_attendance">#26A69A</color>
+    <color name="card_reports">#6A1B9A</color>
+    <color name="card_logout">#C62828</color>
+</resources>
